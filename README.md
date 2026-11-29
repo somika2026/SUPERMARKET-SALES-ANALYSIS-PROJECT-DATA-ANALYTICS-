@@ -91,8 +91,11 @@ This indicates almost no linear relationship between these two variables in the 
 ## 7. Recommendations
 
 1.Focus on leading product categories: Monitor the availability and demand for Fruits and Vegetables and Snack Foods, as together they contribute around 29.42% of total sales.
+
 2.Review Supermarket Type1 performance: Since this outlet type contributes approximately 65.54% of sales, its product assortment and operational practices can be studied to identify practices that may be useful for other outlet types.
+
 3.Evaluate Tier 3 locations: Tier 3 outlets contribute the largest share of sales. Further analysis of their product mix and outlet characteristics may help identify opportunities for growth.
+
 4.Analyse product visibility alongside other factors: Since visibility has almost no linear correlation with sales, decisions should also consider product category, outlet type, product availability and other business factors.
 
 ## 8. How to use the dashboard
