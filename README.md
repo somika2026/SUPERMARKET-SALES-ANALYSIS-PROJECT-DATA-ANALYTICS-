@@ -117,7 +117,9 @@ The charts and KPI values update according to the selected filters.
 ## 9. Limitations
 
 1.The dataset does not contain transaction dates, so monthly, quarterly and yearly sales trends cannot be analysed.
+
 2.Profit and cost information are not available; therefore, profit margin and profitability cannot be calculated.
+
 3.The relationship between product visibility and sales does not establish causation.
 
 
