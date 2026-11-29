@@ -38,10 +38,15 @@ The dataset contains product-level and outlet-level information, including sales
 The following checks and preparation steps were performed in Excel:
 
 1.Checked the dataset for missing values and duplicate records.
+
 2.Identified 1,463 missing values in the Item Weight column.
+
 3.Checked column data types and ensured numerical fields were suitable for calculations.
+
 4.Created an additional Outlier Flag column to identify unusually high or low sales values.
+
 5.Used the Interquartile Range (IQR) method to check for sales outliers.
+
 6.Reviewed different Item Fat Content labels, including "Low Fat", "low fat", "LF", "Regular" and "reg" and converted them in only two labels- Low Fat and Regular.
 
 Outlier Detection
