@@ -62,7 +62,10 @@ No sales records were flagged as statistical outliers using these bounds.
 ## 4. KPI definitions
 
 Total Sales Revenue: Adds the sales values of all records.
+
 Average Sales Value: Calculates the average sales amount per record.
+
+
 Average Product Visibility: Calculates the average of the Item Visibility field and displays it as a percentage.
 
 These are aggregate values from the full dataset. Dashboard slicers can change the figures when filters are applied.
